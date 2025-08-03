@@ -1,0 +1,19 @@
+{
+  "name": "echo-replay",
+  "version": "2.0.0",
+  "description": "Command line tool to replay Chrome browser actions recorded by Echo Pilot using native messaging",
+  "main": "echo-replay-native.js",
+  "bin": {
+    "echo-replay": "./echo-replay-native.js"
+  },
+  "scripts": {
+    "test": "node echo-replay-native.js --help"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  },
+  "keywords": ["cli", "browser-automation", "chrome-extension", "replay", "native-messaging"],
+  "author": "Echo Pilot",
+  "license": "MIT"
+}

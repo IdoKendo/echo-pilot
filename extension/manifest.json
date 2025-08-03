@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Echo Pilot - Action Recorder",
+  "version": "1.0.0",
+  "description": "Record and replay browser actions from the command line",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "tabs",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "logger.js",
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Echo Pilot Recorder"
+  }
+}

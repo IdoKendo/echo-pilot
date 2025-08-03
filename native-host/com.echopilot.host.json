@@ -1,0 +1,9 @@
+{
+  "name": "com.echopilot.host",
+  "description": "Echo Pilot Native Messaging Host",
+  "path": "/Users/idoslonimsky/personal/echo-pilot/native-host/echo-pilot-host.js",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://*/"
+  ]
+}
